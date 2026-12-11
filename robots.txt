@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://extract-lg20.onrender.com/sitemap.xml
