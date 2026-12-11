@@ -27,7 +27,7 @@ COPY server.js ./
 
 RUN mkdir -p public
 
-COPY index.html style.css app.js quicksilver.js success-animation.js ./public/
+COPY index.html style.css app.js quicksilver.js success-animation.js sitemap.xml robots.txt ./public/
 COPY quicksilver.css ./public/
 
 EXPOSE 3000
